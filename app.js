@@ -58,7 +58,13 @@
     var list = all.filter(function (v) {
       return !q || (v.title + " " + v.channel).toLowerCase().indexOf(q) !== -1;
     });
-    list.sort(function (a, b) { return a.upload_date < b.upload_date ? 1 : a.upload_date > b.upload_date ? -1 : 0; });
+    // 카테고리 안 표시 순서: 명시적인 order(작을수록 위)를 먼저 따르고, 없으면 업로드일 최신순.
+    list.sort(function (a, b) {
+      var ao = typeof a.order === "number" ? a.order : Infinity;
+      var bo = typeof b.order === "number" ? b.order : Infinity;
+      if (ao !== bo) return ao < bo ? -1 : 1;
+      return a.upload_date < b.upload_date ? 1 : a.upload_date > b.upload_date ? -1 : 0;
+    });
     el.grid.replaceChildren.apply(el.grid, list.map(card));
     el.meta.textContent = state.cat + " · " + (q ? list.length + "개 검색됨 (전체 " + all.length + "개)" : all.length + "개");
     if (!list.length) {

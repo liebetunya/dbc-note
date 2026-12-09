@@ -15,7 +15,8 @@
       "channel": "다온 영가",
       "duration": 2639,
       "upload_date": "2023-09-08",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 5
     },
     {
       "id": "lIt4M2ehM30",
@@ -26,7 +27,8 @@
       "channel": "이글드림그룹 2",
       "duration": 8055,
       "upload_date": "2026-04-09",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 2
     },
     {
       "id": "c1mvlfNsgIQ",
@@ -37,7 +39,8 @@
       "channel": "배세웅",
       "duration": 3863,
       "upload_date": "2021-05-24",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 9
     },
     {
       "id": "2YnkY5o44Os",
@@ -48,7 +51,8 @@
       "channel": "One Team",
       "duration": 3524,
       "upload_date": "2022-05-25",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 6
     },
     {
       "id": "Hw9jtK4Y1sw",
@@ -59,7 +63,8 @@
       "channel": "JMTV 손재모TV",
       "duration": 2397,
       "upload_date": "2024-11-17",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 3
     },
     {
       "id": "2uDAl_vTYuw",
@@ -70,7 +75,8 @@
       "channel": "방바라방 bangbarabang",
       "duration": 4429,
       "upload_date": "2019-04-18",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 10
     },
     {
       "id": "r0Z9SzS3dH0",
@@ -81,7 +87,8 @@
       "channel": "암웨이동산",
       "duration": 1391,
       "upload_date": "2022-02-06",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 7
     },
     {
       "id": "zv3ISLfjF5w",
@@ -92,7 +99,8 @@
       "channel": "JMTV 손재모TV",
       "duration": 4235,
       "upload_date": "2026-07-29",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 1
     },
     {
       "id": "HW8zW37pewU",
@@ -103,7 +111,8 @@
       "channel": "암웨이동산",
       "duration": 1780,
       "upload_date": "2022-02-06",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 8
     },
     {
       "id": "H99HTzQWP-M",
@@ -114,7 +123,308 @@
       "channel": "조양현-드림메이커",
       "duration": 2948,
       "upload_date": "2023-11-03",
-      "category": "Q&A"
+      "category": "Q&A",
+      "order": 4
+    },
+    {
+      "id": "Oay7thUitjA",
+      "url": "https://youtu.be/Oay7thUitjA",
+      "type": "watch",
+      "post_date": "2026-03-14",
+      "title": "260314토. 창원. 박주희스폰서님.N&B",
+      "channel": "생활의기준",
+      "duration": 3680,
+      "upload_date": "2026-03-14",
+      "category": "넛츠 앤 볼츠",
+      "order": 1
+    },
+    {
+      "id": "bwotYeU_sEw",
+      "url": "https://youtu.be/bwotYeU_sEw",
+      "type": "watch",
+      "post_date": "2026-01-08",
+      "title": "26.01.08.목. 박주희스폰서님.N&B",
+      "channel": "생활의기준",
+      "duration": 4294,
+      "upload_date": "2026-01-08",
+      "category": "넛츠 앤 볼츠",
+      "order": 2
+    },
+    {
+      "id": "s0MczfERTdg",
+      "url": "https://www.youtube.com/watch?v=s0MczfERTdg",
+      "type": "watch",
+      "post_date": "2026-11-01",
+      "title": "11월 DBC 3주차 1교시 Nuts & Bolts 2",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 4096,
+      "upload_date": "2026-11-22",
+      "category": "넛츠 앤 볼츠",
+      "order": 3
+    },
+    {
+      "id": "JaJkxNaxMkQ",
+      "url": "https://www.youtube.com/watch?v=JaJkxNaxMkQ",
+      "type": "watch",
+      "post_date": "2026-11-01",
+      "title": "11월 DBC 2주차 2교시 Nuts & Bolts 1",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 4809,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 4
+    },
+    {
+      "id": "sl4ojfHHFMg",
+      "url": "https://www.youtube.com/watch?v=sl4ojfHHFMg",
+      "type": "watch",
+      "post_date": "2026-10-01",
+      "title": "10월 DBC 3주차 1교시 Nuts & Bolts 2",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3891,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 5
+    },
+    {
+      "id": "u0ONxkiuqSM",
+      "url": "https://www.youtube.com/watch?v=u0ONxkiuqSM",
+      "type": "watch",
+      "post_date": "2026-10-01",
+      "title": "10월 DBC 2주차 2교시 Nuts & Bolts 1",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3895,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 6
+    },
+    {
+      "id": "DWr8Qlt4xxw",
+      "url": "https://www.youtube.com/watch?v=DWr8Qlt4xxw",
+      "type": "watch",
+      "post_date": "2026-09-01",
+      "title": "9월 DBC 3주차 1교시 Nuts & Bolts 2",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 4082,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 7
+    },
+    {
+      "id": "jSOUyUCOQf8",
+      "url": "https://www.youtube.com/watch?v=jSOUyUCOQf8",
+      "type": "watch",
+      "post_date": "2026-09-01",
+      "title": "9월 DBC 2주차 2교시 Nuts & Bolts 1",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3771,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 8
+    },
+    {
+      "id": "xiWui42fIEo",
+      "url": "https://www.youtube.com/watch?v=xiWui42fIEo",
+      "type": "watch",
+      "post_date": "2026-08-01",
+      "title": "8월 DBC 3주차 1교시 Nuts & Bolts 2",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3781,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 9
+    },
+    {
+      "id": "vMbQsozmCY4",
+      "url": "https://www.youtube.com/watch?v=vMbQsozmCY4",
+      "type": "watch",
+      "post_date": "2026-08-01",
+      "title": "8월 DBC 2주차 2교시 Nuts & Bolts 1",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3752,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 10
+    },
+    {
+      "id": "MKwecpKzCXo",
+      "url": "https://www.youtube.com/watch?v=MKwecpKzCXo",
+      "type": "watch",
+      "post_date": "2026-07-01",
+      "title": "7월 DBC 3주차 1교시 Nuts & Bolts 2",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3481,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 11
+    },
+    {
+      "id": "c-3UJ239V_0",
+      "url": "https://www.youtube.com/watch?v=c-3UJ239V_0",
+      "type": "watch",
+      "post_date": "2026-07-01",
+      "title": "7월 DBC 2주차 2교시 Nuts & Bolts 1",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 4023,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 12
+    },
+    {
+      "id": "USd4thYJpIc",
+      "url": "https://www.youtube.com/watch?v=USd4thYJpIc",
+      "type": "watch",
+      "post_date": "2026-06-01",
+      "title": "6월 DBC 3주차 1교시 Nuts & Bolts 2",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3631,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 13
+    },
+    {
+      "id": "TBcheTWpsME",
+      "url": "https://www.youtube.com/watch?v=TBcheTWpsME",
+      "type": "watch",
+      "post_date": "2026-06-01",
+      "title": "6월 DBC 2주차 2교시 Nuts & Bolts 1",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3319,
+      "upload_date": "2026-11-18",
+      "category": "넛츠 앤 볼츠",
+      "order": 14
+    },
+    {
+      "id": "dzkr9XdIkvs",
+      "url": "https://www.youtube.com/watch?v=dzkr9XdIkvs",
+      "type": "watch",
+      "post_date": "2023-06-29",
+      "title": "[재방송] 6월 29일 EAGLE DREAM ONLINE  D.B.C 5주차",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 2054,
+      "upload_date": "2023-06-29",
+      "category": "넛츠 앤 볼츠",
+      "order": 15
+    },
+    {
+      "id": "ycPqvU435a8",
+      "url": "https://www.youtube.com/watch?v=ycPqvU435a8",
+      "type": "watch",
+      "post_date": "2026-11-01",
+      "title": "11월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3420,
+      "upload_date": "2026-11-18",
+      "category": "텐코아",
+      "order": 1
+    },
+    {
+      "id": "2_Vk-Ty3z_s",
+      "url": "https://www.youtube.com/watch?v=2_Vk-Ty3z_s",
+      "type": "watch",
+      "post_date": "2026-10-01",
+      "title": "10월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3596,
+      "upload_date": "2026-10-18",
+      "category": "텐코아",
+      "order": 2
+    },
+    {
+      "id": "P1TWRyh_7Fs",
+      "url": "https://www.youtube.com/watch?v=P1TWRyh_7Fs",
+      "type": "watch",
+      "post_date": "2026-09-01",
+      "title": "9월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3731,
+      "upload_date": "2026-11-18",
+      "category": "텐코아",
+      "order": 3
+    },
+    {
+      "id": "6M26SiTmAbI",
+      "url": "https://www.youtube.com/watch?v=6M26SiTmAbI",
+      "type": "watch",
+      "post_date": "2026-08-01",
+      "title": "8월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3592,
+      "upload_date": "2026-11-18",
+      "category": "텐코아",
+      "order": 4
+    },
+    {
+      "id": "iUY-bzZIYUM",
+      "url": "https://www.youtube.com/watch?v=iUY-bzZIYUM",
+      "type": "watch",
+      "post_date": "2026-07-01",
+      "title": "7월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3357,
+      "upload_date": "2026-11-18",
+      "category": "텐코아",
+      "order": 5
+    },
+    {
+      "id": "bwf9Zqx0OBs",
+      "url": "https://www.youtube.com/watch?v=bwf9Zqx0OBs",
+      "type": "watch",
+      "post_date": "2026-06-01",
+      "title": "6월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3627,
+      "upload_date": "2026-11-18",
+      "category": "텐코아",
+      "order": 6
+    },
+    {
+      "id": "Z4se6JZFncs",
+      "url": "https://www.youtube.com/watch?v=Z4se6JZFncs",
+      "type": "watch",
+      "post_date": "2026-05-01",
+      "title": "5월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3507,
+      "upload_date": "2026-05-17",
+      "category": "텐코아",
+      "order": 7
+    },
+    {
+      "id": "cIIWdKwlovE",
+      "url": "https://www.youtube.com/watch?v=cIIWdKwlovE",
+      "type": "watch",
+      "post_date": "2026-04-01",
+      "title": "4월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3866,
+      "upload_date": "2026-04-19",
+      "category": "텐코아",
+      "order": 8
+    },
+    {
+      "id": "DoDe1xXPv0M",
+      "url": "https://www.youtube.com/watch?v=DoDe1xXPv0M",
+      "type": "watch",
+      "post_date": "2026-03-01",
+      "title": "3월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3575,
+      "upload_date": "2026-03-22",
+      "category": "텐코아",
+      "order": 9
+    },
+    {
+      "id": "olRECJxa6OY",
+      "url": "https://www.youtube.com/watch?v=olRECJxa6OY",
+      "type": "watch",
+      "post_date": "2026-01-01",
+      "title": "1월 DBC 2주차 1교시 10-CORE",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3712,
+      "upload_date": "2026-01-18",
+      "category": "텐코아",
+      "order": 10
     }
   ]
 }
