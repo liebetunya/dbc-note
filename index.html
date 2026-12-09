@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F2F4F6">
+  <meta name="description" content="DBC 나만의 노트 만들기 - Q&A, 넛츠 앤 볼츠, 텐코아 영상 모음">
+  <title>DBC 나만의 노트 만들기</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <h1>DBC 나만의 노트 만들기</h1>
+      <p class="lede">Q&amp;A, 넛츠 앤 볼츠, 텐코아 영상을 모아 두는 노트예요.</p>
+    </header>
+    <div class="sticky">
+      <div class="search">
+        <label class="sr" for="q">검색</label>
+        <input id="q" type="search" placeholder="제목, 채널 검색" autocomplete="off" enterkeyhint="search">
+      </div>
+      <div id="chips" class="chips" role="tablist" aria-label="분류"></div>
+    </div>
+    <p id="meta" class="meta" aria-live="polite"></p>
+    <div id="grid" class="grid"></div>
+    <div id="empty" class="empty" hidden></div>
+  </div>
+  <noscript><p class="empty">자바스크립트를 켜야 볼 수 있어요.</p></noscript>
+  <script src="app.js?v=1"></script>
+</body>
+</html>
